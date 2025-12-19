@@ -1,0 +1,18 @@
+node_modules
+.next
+.env*
+*.log
+/.turbo
+/coverage
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+.DS_Store
+/.idea
+/.vscode
+
+# Playwright
+/test-results/
+/playwright-report/
+/playwright/.cache/
+
